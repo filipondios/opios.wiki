@@ -70,4 +70,4 @@ Cada archivo `tema_N.json` es un array de preguntas:
 ]
 ```
 
-`id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`. Para más información acerca del formato de los archivos, dirígete a [Formato de las preguntas](https://github.com/filipondios/opios/wiki/Formato-de-las-preguntas)
+`id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`. Para más información acerca del formato de los archivos, dirígete a la página [formato de las preguntas](https://github.com/filipondios/opios/wiki/Formato-de-las-preguntas).
