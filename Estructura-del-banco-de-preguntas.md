@@ -12,9 +12,11 @@ preguntas/
   examenes/        material propio que no se importa (opcional)
 ```
 
-De esta manera, cada directorio `bloque_N/` define un bloque, y `N` es su número natural, donde `info.json` contiene el nombre del bloque y los títulos de sus temas y cada `tema_N.json` contiene las preguntas del tema `N` de ese bloque. Actualmente, los directorios `generated/` y `examenes/` se ignoran ya que estan reservados para el usuario, importando únicamente los archivos `bloque_N/tema_N.json`.
+De esta manera, cada directorio `bloque_N/` define un bloque, y `N` es su número natural, donde `info.json` contiene el nombre del bloque y los títulos de sus temas y cada `tema_N.json` contiene las preguntas del tema `N` de ese bloque. Actualmente, los directorios `generated/` y `examenes/` se ignoran ya que estan reservados para el usuario, importando únicamente los archivos `bloque_N/tema_N.json`. 
 
-El formato esperado de los diferentes archivos mostrados anteriormente se muestran a continuación. En primer lugar, `info.json`:
+## Formato de los archivos
+
+Cada archivo `info.json` informa del nombre del bloque y sus temas:
 
 ```json
 {
@@ -25,7 +27,7 @@ El formato esperado de los diferentes archivos mostrados anteriormente se muestr
 }
 ```
 
-Cada `tema_N.json` es un array de preguntas:
+Cada archivo `tema_N.json` es un array de preguntas:
 
 ```json
 [
