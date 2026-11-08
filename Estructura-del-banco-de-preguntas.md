@@ -41,4 +41,4 @@ Cada archivo `tema_N.json` es un array de preguntas:
 ]
 ```
 
-`id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`. Los límites de validación y un prompt de ejemplo para generar preguntas están en [`formato-preguntas.md`](formato-preguntas.md).
+`id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`.
