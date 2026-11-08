@@ -12,13 +12,9 @@ preguntas/
   examenes/        material propio que no se importa (opcional)
 ```
 
-- Cada directorio `bloque_N/` define un bloque, y `N` es su número estable.
-- `info.json` contiene el nombre del bloque y los títulos de sus temas.
-- Cada `tema_N.json` contiene las preguntas del tema `N` de ese bloque.
-- Los directorios `generated/` y `examenes/` se ignoran; solo se importan los archivos `bloque_N/tema_N.json`.
-- `generated/` puede conservar las preguntas creadas con un modelo para saber de dónde salieron; su contenido no se importa.
+De esta manera, cada directorio `bloque_N/` define un bloque, y `N` es su número natural, donde `info.json` contiene el nombre del bloque y los títulos de sus temas y cada `tema_N.json` contiene las preguntas del tema `N` de ese bloque. Actualmente, los directorios `generated/` y `examenes/` se ignoran ya que estan reservados para el usuario, importando únicamente los archivos `bloque_N/tema_N.json`.
 
-`info.json`:
+El formato esperado de los diferentes archivos mostrados anteriormente se muestran a continuación. En primer lugar, `info.json`:
 
 ```json
 {
@@ -43,6 +39,4 @@ Cada `tema_N.json` es un array de preguntas:
 ]
 ```
 
-`id_externo` es opcional pero recomendable: permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente.
-
-El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`. Los límites de validación y un prompt de ejemplo para generar preguntas están en [`formato-preguntas.md`](formato-preguntas.md).
+`id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`. Los límites de validación y un prompt de ejemplo para generar preguntas están en [`formato-preguntas.md`](formato-preguntas.md).
