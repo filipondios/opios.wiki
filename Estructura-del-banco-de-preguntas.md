@@ -42,3 +42,32 @@ Cada archivo `tema_N.json` es un array de preguntas:
 ```
 
 `id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`.
+
+## Formato de los archivos
+
+Cada archivo `info.json` informa del nombre del bloque y sus temas:
+
+```json
+{
+  "nombre": "Bloque 1. El Estado",
+  "temas": [
+    { "numero": 1, "titulo": "La Constitución" }
+  ]
+}
+```
+
+Cada archivo `tema_N.json` es un array de preguntas:
+
+```json
+[
+  {
+    "pregunta": "¿Qué Título de la Constitución regula el Gobierno?",
+    "respuestas": ["Título V", "Título IV", "Título VI", "Título III"],
+    "respuesta_correcta": "b",
+    "explicacion": "Título IV, artículos 97 a 107.",
+    "id_externo": "6f0c2f0e-..."
+  }
+]
+```
+
+`id_externo` es opcional pero recomendable ya que permite editar una pregunta y ejecutar `bun run seed --actualizar` sin duplicarla ni perder su progreso. `bun run ids` lo añade automáticamente. El número del directorio fija el bloque y el nombre del archivo fija el número del tema. Para ampliar el banco, añade más directorios `bloque_N/` con sus archivos `info.json` y `tema_N.json`. Para más información acerca del formato de los archivos, dirígete a [Formato de las preguntas](https://github.com/filipondios/opios/wiki/Formato-de-las-preguntas)
